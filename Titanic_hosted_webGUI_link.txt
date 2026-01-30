@@ -1,0 +1,6 @@
+Name: PAM DAVID
+Matric Number: 23CG034152
+Machine Learning Algorithm Used: Random Forest Classifier
+Model Persistence Method Used: Joblib (Compressed)
+Live URL: https://titanicprojectpamdavid23cg034152-yscvb7dlba6pvkciwussn7.streamlit.app/
+GitHub Repository Link: https://github.com/dpam17/Titanic_Project_PAMDAVID_23CG034152
